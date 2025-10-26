@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: lightgray;
+}
+.nav-bar{
+    height: 60px;
+    background-color: #2E2E2E;
+    display: flex;
+    color: whitesmoke;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.logo{
+    font-size: 1.2rem ;
+    font-weight: 900;
+
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+    margin-left: 25px;
+    font-size: 1.05rem;
+    font-weight: 900;
+}
+.pannel{
+    height: 100px;
+    color: whitesmoke;
+    background-color: #2E2E1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family :sans-serif;
+}
+.pannel p{
+    margin: 10px 0px 0px 70px;
+}
+
+/* hero-section */
+
+.hero-section {
+    height: 500px;
+    margin: 8px 20px 8px 20px;                         
+    background-image: url('/hero-img.png');
+    background-size: cover;                
+    background-position: center;           
+    background-repeat: no-repeat;          
+    display: flex;
+    justify-content: center;
+    align-items: center;                 
+}
+
+.about{
+    height: 350px;
+    color: whitesmoke;
+    background-color: #2E2E1f;
+    padding: 40px;
+    line-height: 45px;
+}
+
+
+/** .hero-content{
+    color:chocolate;
+    font-size: 1.50rem;
+    margin-bottom: 50px; 
+}
+.search-bar{
+    display: flex;
+    height: 30px;    
+}  **/ 
+
+/* feature section  */
+ 
+.rent h2 {
+    font-size: 2rem;
+    margin: 20px 0px 20px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.properties{
+    margin: 10px 25px 0px 55px;
+    display: flex;
+    flex-wrap: wrap;
+} 
+
+.box{
+    height: 420px;
+    width: 22%;
+    border: solid black 2px;
+    margin: 0px 40px 40px 0px;
+}
+.bg-image{
+    height: 350px;
+    background-image: url(/box.png);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 15px;
+}
+.box p{
+    font-size: 1rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+
+
+/* footer  */
+
+.footer{
+    height: 200px;
+    background-color: #2E2E2E ;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
