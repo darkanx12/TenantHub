@@ -1,0 +1,17 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: lightgrey;
+    margin: 100px;
+    line-height: 50px;
+}
+button{
+    background-color: green;
+    color: white;
+    height: 30px;
+    width: 50px;
+    
+}
